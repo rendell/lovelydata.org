@@ -1,0 +1,320 @@
+year,segment,indicator,value
+2009,All (hotels + timeshare),Total Rooms,8289.416666666666
+2010,All (hotels + timeshare),Total Rooms,8339.666666666666
+2011,All (hotels + timeshare),Total Rooms,8248.5
+2012,All (hotels + timeshare),Total Rooms,7997.416666666667
+2013,All (hotels + timeshare),Total Rooms,8201.75
+2014,All (hotels + timeshare),Total Rooms,8519.5
+2015,All (hotels + timeshare),Total Rooms,8519.416666666666
+2016,All (hotels + timeshare),Total Rooms,8608.25
+2017,All (hotels + timeshare),Total Rooms,8650.083333333334
+2018,All (hotels + timeshare),Total Rooms,8632.75
+2019,All (hotels + timeshare),Total Rooms,8709.333333333334
+2009,All (hotels + timeshare),Total Rooms Reported,7459.25
+2010,All (hotels + timeshare),Total Rooms Reported,7287.166666666667
+2011,All (hotels + timeshare),Total Rooms Reported,7179.666666666667
+2012,All (hotels + timeshare),Total Rooms Reported,7219.25
+2013,All (hotels + timeshare),Total Rooms Reported,7923.083333333333
+2014,All (hotels + timeshare),Total Rooms Reported,6893.083333333333
+2015,All (hotels + timeshare),Total Rooms Reported,7647.166666666667
+2016,All (hotels + timeshare),Total Rooms Reported,6891.916666666667
+2017,All (hotels + timeshare),Total Rooms Reported,6077.333333333333
+2018,All (hotels + timeshare),Total Rooms Reported,6213.083333333333
+2019,All (hotels + timeshare),Total Rooms Reported,8296.583333333334
+2009,All (hotels + timeshare),Rooms Coverage,0.8998522212057544
+2010,All (hotels + timeshare),Rooms Coverage,0.8737959151045207
+2011,All (hotels + timeshare),Rooms Coverage,0.8704208846052818
+2012,All (hotels + timeshare),Rooms Coverage,0.9026977461471933
+2013,All (hotels + timeshare),Rooms Coverage,0.9660235112425194
+2014,All (hotels + timeshare),Rooms Coverage,0.8090948216835886
+2015,All (hotels + timeshare),Rooms Coverage,0.8976162295931843
+2016,All (hotels + timeshare),Rooms Coverage,0.8006176245655815
+2017,All (hotels + timeshare),Rooms Coverage,0.7025751197001955
+2018,All (hotels + timeshare),Rooms Coverage,0.7197107912696803
+2019,All (hotels + timeshare),Rooms Coverage,0.9526083129210043
+2009,All (hotels + timeshare),Occupancy,0.7436302665090316
+2010,All (hotels + timeshare),Occupancy,0.7665029464008797
+2011,All (hotels + timeshare),Occupancy,0.778087005905019
+2012,All (hotels + timeshare),Occupancy,0.7903494585706538
+2013,All (hotels + timeshare),Occupancy,0.7853305844414703
+2014,All (hotels + timeshare),Occupancy,0.7915811741755527
+2015,All (hotels + timeshare),Occupancy,0.7999447477980636
+2016,All (hotels + timeshare),Occupancy,0.8043067052700984
+2017,All (hotels + timeshare),Occupancy,0.8480512655406853
+2018,All (hotels + timeshare),Occupancy,0.8514241228352794
+2019,All (hotels + timeshare),Occupancy,0.844823151656225
+2009,All (hotels + timeshare),Total Room night,2720208
+2010,All (hotels + timeshare),Total Room night,2660025
+2011,All (hotels + timeshare),Total Room night,2620144
+2012,All (hotels + timeshare),Total Room night,2642173
+2013,All (hotels + timeshare),Total Room night,2892317
+2014,All (hotels + timeshare),Total Room night,2513866
+2015,All (hotels + timeshare),Total Room night,2790839
+2016,All (hotels + timeshare),Total Room night,2520674
+2017,All (hotels + timeshare),Total Room night,2230114
+2018,All (hotels + timeshare),Total Room night,2281299
+2019,All (hotels + timeshare),Total Room night,3028725
+2009,All (hotels + timeshare),Room Nights Occp,2022829
+2010,All (hotels + timeshare),Room Nights Occp,2038917
+2011,All (hotels + timeshare),Room Nights Occp,2038700
+2012,All (hotels + timeshare),Room Nights Occp,2088240
+2013,All (hotels + timeshare),Room Nights Occp,2271425
+2014,All (hotels + timeshare),Room Nights Occp,1989929
+2015,All (hotels + timeshare),Room Nights Occp,2232517
+2016,All (hotels + timeshare),Room Nights Occp,2027395
+2017,All (hotels + timeshare),Room Nights Occp,1891251
+2018,All (hotels + timeshare),Room Nights Occp,1942353
+2019,All (hotels + timeshare),Room Nights Occp,2558737
+2009,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1152237
+2010,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1185919
+2011,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1205987
+2012,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1240256
+2013,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1455722
+2014,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1415962
+2015,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1366040
+2016,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1291301
+2017,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1152368
+2018,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1162747
+2019,All (hotels + timeshare),Room Nights Occp Excl. TS Owners & Exchange,1700482
+2009,All (hotels + timeshare),Average Daily Rate US$,174.97515276805035
+2010,All (hotels + timeshare),Average Daily Rate US$,180.03842847614382
+2011,All (hotels + timeshare),Average Daily Rate US$,191.99643354364514
+2012,All (hotels + timeshare),Average Daily Rate US$,195.07171288830693
+2013,All (hotels + timeshare),Average Daily Rate US$,200.8073386882935
+2014,All (hotels + timeshare),Average Daily Rate US$,228.80226014539937
+2015,All (hotels + timeshare),Average Daily Rate US$,243.2506570305409
+2016,All (hotels + timeshare),Average Daily Rate US$,243.76590712777272
+2017,All (hotels + timeshare),Average Daily Rate US$,278.5427428651264
+2018,All (hotels + timeshare),Average Daily Rate US$,311.4633577622647
+2019,All (hotels + timeshare),Average Daily Rate US$,291.506357973798
+2009,All (hotels + timeshare),Revpar US$,74.1167017742761
+2010,All (hotels + timeshare),Revpar US$,80.26653623932106
+2011,All (hotels + timeshare),Revpar US$,88.37117459956399
+2012,All (hotels + timeshare),Revpar US$,91.5681381726329
+2013,All (hotels + timeshare),Revpar US$,101.0676425474801
+2014,All (hotels + timeshare),Revpar US$,128.87532823149684
+2015,All (hotels + timeshare),Revpar US$,119.06459940182866
+2016,All (hotels + timeshare),Revpar US$,124.87737789178611
+2017,All (hotels + timeshare),Revpar US$,143.93154049972333
+2018,All (hotels + timeshare),Revpar US$,158.7486273601137
+2019,All (hotels + timeshare),Revpar US$,163.66666323948195
+2009,All (hotels + timeshare),Total Room Revenue in US$,201612845.10000002
+2010,All (hotels + timeshare),Total Room Revenue in US$,213510993.06
+2011,All (hotels + timeshare),Total Room Revenue in US$,231545202.89999998
+2012,All (hotels + timeshare),Total Room Revenue in US$,241938862.34
+2013,All (hotels + timeshare),Total Room Revenue in US$,292319660.69
+2014,All (hotels + timeshare),Total Room Revenue in US$,323975305.88
+2015,All (hotels + timeshare),Total Room Revenue in US$,332290127.5300001
+2016,All (hotels + timeshare),Total Room Revenue in US$,314775159.64000005
+2017,All (hotels + timeshare),Total Room Revenue in US$,320983743.51
+2018,All (hotels + timeshare),Total Room Revenue in US$,362153084.848
+2019,All (hotels + timeshare),Total Room Revenue in US$,495701314.62
+2009,Hotel,Total Rooms,4436.416666666667
+2010,Hotel,Total Rooms,4439.166666666667
+2011,Hotel,Total Rooms,4513.833333333333
+2012,Hotel,Total Rooms,4348.25
+2013,Hotel,Total Rooms,4551.75
+2014,Hotel,Total Rooms,4869.5
+2015,Hotel,Total Rooms,4869.416666666667
+2016,Hotel,Total Rooms,4957.333333333333
+2017,Hotel,Total Rooms,5001.416666666667
+2018,Hotel,Total Rooms,4977.416666666667
+2019,Hotel,Total Rooms,5052.333333333333
+2009,Hotel,Total Rooms Reported,3811.4166666666665
+2010,Hotel,Total Rooms Reported,3923.6666666666665
+2011,Hotel,Total Rooms Reported,3982
+2012,Hotel,Total Rooms Reported,3759.25
+2013,Hotel,Total Rooms Reported,4551.75
+2014,Hotel,Total Rooms Reported,4371.666666666667
+2015,Hotel,Total Rooms Reported,4209.583333333333
+2016,Hotel,Total Rooms Reported,4109.083333333333
+2017,Hotel,Total Rooms Reported,3342.4166666666665
+2018,Hotel,Total Rooms Reported,3318.4166666666665
+2019,Hotel,Total Rooms Reported,4809.583333333333
+2009,Hotel,Rooms Coverage,0.859120536468997
+2010,Hotel,Rooms Coverage,0.8838746010887929
+2011,Hotel,Rooms Coverage,0.8821770114093712
+2012,Hotel,Rooms Coverage,0.8645432070373139
+2013,Hotel,Rooms Coverage,1
+2014,Hotel,Rooms Coverage,0.8977649998288668
+2015,Hotel,Rooms Coverage,0.8644943781767152
+2016,Hotel,Rooms Coverage,0.8288898601398601
+2017,Hotel,Rooms Coverage,0.668293983371378
+2018,Hotel,Rooms Coverage,0.6666945704766528
+2019,Hotel,Rooms Coverage,0.9519528930527149
+2009,Hotel,Occupancy %,0.7200498866050152
+2010,Hotel,Occupancy %,0.7344916425788613
+2011,Hotel,Occupancy %,0.7447037170820647
+2012,Hotel,Occupancy %,0.7870031063349173
+2013,Hotel,Occupancy %,0.7806444664264689
+2014,Hotel,Occupancy %,0.7979602430455423
+2015,Hotel,Occupancy %,0.774647263960719
+2016,Hotel,Occupancy %,0.7885771376459969
+2017,Hotel,Occupancy %,0.8488359892451964
+2018,Hotel,Occupancy %,0.8508465424113372
+2019,Hotel,Occupancy %,0.8452582075177425
+2009,Hotel,Total Room night,1391155
+2010,Hotel,Total Room night,1432260
+2011,Hotel,Total Room night,1453425
+2012,Hotel,Total Room night,1375898
+2013,Hotel,Total Room night,1661964
+2014,Hotel,Total Room night,1595092
+2015,Hotel,Total Room night,1536418
+2016,Hotel,Total Room night,1503371
+2017,Hotel,Total Room night,1219920
+2018,Hotel,Total Room night,1211162
+2019,Hotel,Total Room night,1756804
+2009,Hotel,Room Nights Occp,1001701
+2010,Hotel,Room Nights Occp,1051983
+2011,Hotel,Room Nights Occp,1082371
+2012,Hotel,Room Nights Occp,1082836
+2013,Hotel,Room Nights Occp,1297403
+2014,Hotel,Room Nights Occp,1272820
+2015,Hotel,Room Nights Occp,1190182
+2016,Hotel,Room Nights Occp,1185524
+2017,Hotel,Room Nights Occp,1035512
+2018,Hotel,Room Nights Occp,1030513
+2019,Hotel,Room Nights Occp,1484953
+2009,Hotel,Average Daily Rate US$,179.20671563670197
+2010,Hotel,Average Daily Rate US$,180.76420799575658
+2011,Hotel,Average Daily Rate US$,193.373535007867
+2012,Hotel,Average Daily Rate US$,200.54083681185327
+2013,Hotel,Average Daily Rate US$,205.0392264084482
+2014,Hotel,Average Daily Rate US$,236.40985265787776
+2015,Hotel,Average Daily Rate US$,252.61376323957174
+2016,Hotel,Average Daily Rate US$,250.20713330139247
+2017,Hotel,Average Daily Rate US$,291.2741830901042
+2018,Hotel,Average Daily Rate US$,332.70393095477687
+2019,Hotel,Average Daily Rate US$,309.8049109971831
+2009,Hotel,Revpar US$,129.03777527306445
+2010,Hotel,Revpar US$,132.7698000502702
+2011,Hotel,Revpar US$,144.00599030565732
+2012,Hotel,Revpar US$,157.82626151793224
+2013,Hotel,Revpar US$,160.062737496119
+2014,Hotel,Revpar US$,188.64566348524096
+2015,Hotel,Revpar US$,195.68656053235512
+2016,Hotel,Revpar US$,197.30762499742247
+2017,Hotel,Revpar US$,247.24400934487508
+2018,Hotel,Revpar US$,283.0799892995322
+2019,Hotel,Revpar US$,261.8651437496727
+2009,Hotel,Total Room Revenue in US$,179511546.26
+2010,Hotel,Total Room Revenue in US$,190160873.82
+2011,Hotel,Total Room Revenue in US$,209301906.46
+2012,Hotel,Total Room Revenue in US$,217152837.56999993
+2013,Hotel,Total Room Revenue in US$,266018507.45999992
+2014,Hotel,Total Room Revenue in US$,300907188.65999997
+2015,Hotel,Total Room Revenue in US$,300656353.96
+2016,Hotel,Total Room Revenue in US$,296626561.5
+2017,Hotel,Total Room Revenue in US$,301617911.88
+2018,Hotel,Total Room Revenue in US$,342855726
+2019,Hotel,Total Room Revenue in US$,460045732
+2009,Timeshare,Total Rooms,3853
+2010,Timeshare,Total Rooms,3900.5
+2011,Timeshare,Total Rooms,3734.6666666666665
+2012,Timeshare,Total Rooms,3649.1666666666665
+2013,Timeshare,Total Rooms,3650
+2014,Timeshare,Total Rooms,3650
+2015,Timeshare,Total Rooms,3650
+2016,Timeshare,Total Rooms,3650.9166666666665
+2017,Timeshare,Total Rooms,3648.6666666666665
+2018,Timeshare,Total Rooms,3655.3333333333335
+2019,Timeshare,Total Rooms,3657
+2009,Timeshare,Total Rooms Reported,3647.8333333333335
+2010,Timeshare,Total Rooms Reported,3363.5
+2011,Timeshare,Total Rooms Reported,3197.6666666666665
+2012,Timeshare,Total Rooms Reported,3460
+2013,Timeshare,Total Rooms Reported,3371.3333333333335
+2014,Timeshare,Total Rooms Reported,2521.4166666666665
+2015,Timeshare,Total Rooms Reported,3437.5833333333335
+2016,Timeshare,Total Rooms Reported,2782.8333333333335
+2017,Timeshare,Total Rooms Reported,2734.9166666666665
+2018,Timeshare,Total Rooms Reported,2894.6666666666665
+2019,Timeshare,Total Rooms Reported,3487
+2009,Timeshare,Rooms Coverage,0.9467514490872914
+2010,Timeshare,Rooms Coverage,0.8623253429047558
+2011,Timeshare,Rooms Coverage,0.8562120671188861
+2012,Timeshare,Rooms Coverage,0.9481616807490295
+2013,Timeshare,Rooms Coverage,0.9236529680365297
+2014,Timeshare,Rooms Coverage,0.6907990867579908
+2015,Timeshare,Rooms Coverage,0.9418036529680366
+2016,Timeshare,Rooms Coverage,0.7622286640341468
+2017,Timeshare,Rooms Coverage,0.7495660515256715
+2018,Timeshare,Rooms Coverage,0.7919022432974648
+2019,Timeshare,Rooms Coverage,0.9535138091331693
+2009,Timeshare,Occupancy %,0.7683124751232645
+2010,Timeshare,Occupancy %,0.803846012877057
+2011,Timeshare,Occupancy %,0.8196738032036849
+2012,Timeshare,Occupancy %,0.7939855086770251
+2013,Timeshare,Occupancy %,0.791660604720759
+2014,Timeshare,Occupancy %,0.780506413982111
+2015,Timeshare,Occupancy %,0.8309291697125606
+2016,Timeshare,Occupancy %,0.8275518699935024
+2017,Timeshare,Occupancy %,0.8471036256402236
+2018,Timeshare,Occupancy %,0.8520778180737606
+2019,Timeshare,Occupancy %,0.8442222433625988
+2009,Timeshare,Total Room night,1329053
+2010,Timeshare,Total Room night,1227765
+2011,Timeshare,Total Room night,1166719
+2012,Timeshare,Total Room night,1266275
+2013,Timeshare,Total Room night,1230353
+2014,Timeshare,Total Room night,918774
+2015,Timeshare,Total Room night,1254421
+2016,Timeshare,Total Room night,1017303
+2017,Timeshare,Total Room night,1010194
+2018,Timeshare,Total Room night,1070137
+2019,Timeshare,Total Room night,1271921
+2009,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,1021128
+2010,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,986934
+2011,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,956329
+2012,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,1005404
+2013,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,974022
+2014,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,717109
+2015,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,1042335
+2016,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,841871
+2017,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,855739
+2018,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,911840
+2019,Timeshare,Room Nights Occp Incl. TS Owners & Exchange,1073784
+2009,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,150536
+2010,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,133936
+2011,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,123616
+2012,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,157420
+2013,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,158319
+2014,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,143142
+2015,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,175858
+2016,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,105777
+2017,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,116856
+2018,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,132234
+2019,Timeshare,Room Nights Occp Excl. TS Owners & Exchange,215529
+2009,Timeshare,Average Daily Rate US$,146.81736488281877
+2010,Timeshare,Average Daily Rate US$,174.3378870505316
+2011,Timeshare,Average Daily Rate US$,179.93865227802223
+2012,Timeshare,Average Daily Rate US$,157.45156123745397
+2013,Timeshare,Average Daily Rate US$,166.12758563406788
+2014,Timeshare,Average Daily Rate US$,161.15547651981947
+2015,Timeshare,Average Daily Rate US$,179.88248228684506
+2016,Timeshare,Average Daily Rate US$,171.57414315021225
+2017,Timeshare,Average Daily Rate US$,165.7238963339495
+2018,Timeshare,Average Daily Rate US$,145.9334123447827
+2019,Timeshare,Average Daily Rate US$,165.43287733901238
+2009,Timeshare,Revpar US$,16.629358528215207
+2010,Timeshare,Revpar US$,19.018394595056872
+2011,Timeshare,Revpar US$,19.06482746916781
+2012,Timeshare,Revpar US$,19.573966768671895
+2013,Timeshare,Revpar US$,21.37691640529181
+2014,Timeshare,Revpar US$,25.10749892791916
+2015,Timeshare,Revpar US$,25.21782844037209
+2016,Timeshare,Revpar US$,17.839914106220075
+2017,Timeshare,Revpar US$,19.17040848589479
+2018,Timeshare,Revpar US$,18.032605963535506
+2019,Timeshare,Revpar US$,28.03285944645933
+2009,Timeshare,Total Room Revenue in US$,22101298.840000004
+2010,Timeshare,Total Room Revenue in US$,23350119.240000002
+2011,Timeshare,Total Room Revenue in US$,22243296.439999998
+2012,Timeshare,Total Room Revenue in US$,24786024.770000003
+2013,Timeshare,Total Room Revenue in US$,26301153.229999993
+2014,Timeshare,Total Room Revenue in US$,23068117.22
+2015,Timeshare,Total Room Revenue in US$,31633773.57
+2016,Timeshare,Total Room Revenue in US$,18148598.14
+2017,Timeshare,Total Room Revenue in US$,19365831.630000003
+2018,Timeshare,Total Room Revenue in US$,19297358.847999997
+2019,Timeshare,Total Room Revenue in US$,35655582.62

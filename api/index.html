@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Iteration: 1 (21 Dec 2026). Docs for the static API built by tools/build_api.R. -->
+<title>LovelyData open data API</title>
+<meta name="description" content="Aruba's public statistics as plain CSV and JSON files at fixed addresses: population, tourism and the economy.">
+<style>
+:root{--ink:#22201d;--muted:#605b54;--grid:#e6e3da;--line:#dee3c8;--o:#f38439;--b:#44759e}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:22px 18px 40px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header img{height:30px}h1{font-size:26px;margin:22px 0 6px}h2{font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin:30px 0 8px}
+p{max-width:760px}.sub{color:var(--muted);font-size:16px}
+pre{background:#f7f6f2;border:1px solid var(--grid);border-left:3px solid var(--b);border-radius:6px;padding:12px 14px;overflow:auto;font-size:13.5px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:13.5px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}td a{color:var(--b)}
+.t{color:var(--muted);font-size:12.5px}
+</style></head><body><div class="wrap">
+<header><a href="../"><img src="../assets/lovelydata-logo.png" alt="Lovely Data"></a><a href="../data/" style="color:var(--b)">Database catalogue</a></header>
+<h1>Open data API</h1>
+<p class="sub">Aruba's public statistics as plain CSV and JSON files at fixed addresses. No key, no sign-up: read them straight into R, Python, Excel or a web page.</p>
+
+<h2>How it works</h2>
+<p>Every dataset has an address under <code>https://lovelydata.org/api/v1/</code>, as CSV and, for files under 3 MB, as JSON. The list of everything, with sources, coverage and columns, is <a href="v1/catalogue.json"><code>catalogue.json</code></a>. The <code>v1</code> in the address stays stable: if the format ever changes, it changes under <code>v2</code>.</p>
+<pre><code># R
+gdp &lt;- read.csv("https://lovelydata.org/api/v1/gdp.csv")
+cat &lt;- jsonlite::fromJSON("https://lovelydata.org/api/v1/catalogue.json")
+cat$datasets[, c("id", "title", "coverage")]
+
+# Python
+import pandas as pd
+pop = pd.read_csv("https://lovelydata.org/api/v1/population-age-sex.csv")
+
+# Excel: Data &gt; From Web, and paste a CSV address</code></pre>
+<p>Files are whole datasets, so filter after reading. Each one is a copy of a series in the LovelyData database, which keeps every source revision; the files here carry the vintage column where the source revises.</p>
+
+<h2>Datasets</h2>
+<table id="t"><thead><tr><th>Dataset</th><th>Coverage</th><th>Source</th><th>Files</th></tr></thead><tbody></tbody></table>
+
+<h2>Terms</h2>
+<p>These are public series, republished with attribution. Cite the original source named for each dataset, and LovelyData. Figures are as the source published them; check the source for later revisions. Need a series that is not here, cleaned and combined across sources, or kept up to date for your organisation? <a href="../#work" style="color:var(--b)">Work with us</a>.</p>
+</div>
+<script>
+fetch("v1/catalogue.json").then(r => r.json()).then(c => {
+  document.querySelector("#t tbody").innerHTML = c.datasets.map(d =>
+    `<tr><td><b>${d.title}</b><div class="t">${d.description} <code>${d.id}</code></div></td><td>${d.coverage}</td><td>${d.source}</td>` +
+    `<td><a href="${d.files.csv}">CSV</a>${d.files.json ? ` · <a href="${d.files.json}">JSON</a>` : ""}</td></tr>`).join("");
+});
+</script>
+</body></html>

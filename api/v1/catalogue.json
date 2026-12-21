@@ -1,0 +1,732 @@
+{
+  "name": "LovelyData open data API",
+  "version": "v1",
+  "generated": "2026-12-21",
+  "base_url": "https://lovelydata.org/api/v1/",
+  "terms": "Public series, republished with attribution. Cite the original source named in each entry and LovelyData (lovelydata.org). Figures are as published by the source; check the source for revisions.",
+  "datasets": [
+    {
+      "id": "population-age-sex",
+      "title": "Population by age and sex",
+      "topic": "Population",
+      "coverage": "1991-2025, end of year (2025 provisional)",
+      "source": "CBS Aruba",
+      "description": "Twenty five-year age bands by sex, two vintages side by side.",
+      "rows": 4599,
+      "columns": [
+        {
+          "name": "vintage",
+          "type": "character"
+        },
+        {
+          "name": "period",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "reference",
+          "type": "character"
+        },
+        {
+          "name": "age_band",
+          "type": "character"
+        },
+        {
+          "name": "sex",
+          "type": "character"
+        },
+        {
+          "name": "persons",
+          "type": "numeric"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/population-age-sex.csv",
+        "json": "https://lovelydata.org/api/v1/population-age-sex.json"
+      },
+      "updated": "2026-10-18"
+    },
+    {
+      "id": "population-totals-1985-1996",
+      "title": "Population totals 1985-1996",
+      "topic": "Population",
+      "coverage": "1985-1996, annual",
+      "source": "CBS Aruba Statistical Yearbook 1996",
+      "description": "Total population, early years.",
+      "rows": 12,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "total",
+          "type": "integer"
+        },
+        {
+          "name": "male",
+          "type": "integer"
+        },
+        {
+          "name": "female",
+          "type": "integer"
+        },
+        {
+          "name": "annual_change_pct",
+          "type": "numeric"
+        },
+        {
+          "name": "source",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/population-totals-1985-1996.csv",
+        "json": "https://lovelydata.org/api/v1/population-totals-1985-1996.json"
+      },
+      "updated": "2026-10-18"
+    },
+    {
+      "id": "key-demographic-indicators",
+      "title": "Key demographic indicators",
+      "topic": "Population",
+      "coverage": "1991-2025 Q1, annual",
+      "source": "CBS Aruba",
+      "description": "54 indicators: population, growth, natural growth, net migration, ageing and fertility.",
+      "rows": 1890,
+      "columns": [
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "unit",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "coverage",
+          "type": "character"
+        },
+        {
+          "name": "value",
+          "type": "character"
+        },
+        {
+          "name": "source",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/key-demographic-indicators.csv",
+        "json": "https://lovelydata.org/api/v1/key-demographic-indicators.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "visitor-nights-by-residence",
+      "title": "Visitor nights by country of residence",
+      "topic": "Tourism",
+      "coverage": "2009-2025, annual",
+      "source": "CBS Aruba, from ATA data",
+      "description": "Twelve markets.",
+      "rows": 221,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "residence",
+          "type": "character"
+        },
+        {
+          "name": "nights",
+          "type": "integer"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/visitor-nights-by-residence.csv",
+        "json": "https://lovelydata.org/api/v1/visitor-nights-by-residence.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "tourism-equivalent-population",
+      "title": "Tourism-equivalent population",
+      "topic": "Tourism",
+      "coverage": "1998-2025, annual",
+      "source": "CBS Aruba",
+      "description": "Visitor nights, cruise visitors, residents, and visitors as a share of everyone on the island on an average day.",
+      "rows": 280,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "label_as_printed",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/tourism-equivalent-population.csv",
+        "json": "https://lovelydata.org/api/v1/tourism-equivalent-population.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "yearbook-tourism-tables",
+      "title": "Statistical Yearbook tourism tables",
+      "topic": "Tourism",
+      "coverage": "1991-2015, 18 editions",
+      "source": "CBS Aruba Statistical Yearbooks",
+      "description": "10,421 printed values, all vintages.",
+      "rows": 10421,
+      "columns": [
+        {
+          "name": "edition",
+          "type": "integer"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "month",
+          "type": "logical"
+        },
+        {
+          "name": "page",
+          "type": "integer"
+        },
+        {
+          "name": "table_no",
+          "type": "numeric"
+        },
+        {
+          "name": "table_title",
+          "type": "character"
+        },
+        {
+          "name": "section",
+          "type": "character"
+        },
+        {
+          "name": "row_label",
+          "type": "character"
+        },
+        {
+          "name": "col_label",
+          "type": "character"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "unit",
+          "type": "character"
+        },
+        {
+          "name": "source_line",
+          "type": "character"
+        },
+        {
+          "name": "note",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/yearbook-tourism-tables.csv",
+        "json": "https://lovelydata.org/api/v1/yearbook-tourism-tables.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "accommodation-type-survey",
+      "title": "Type of accommodation used (survey)",
+      "topic": "Accommodation",
+      "coverage": "2000-2019, annual",
+      "source": "CBS Aruba",
+      "description": "Shares of surveyed visitors by place of stay.",
+      "rows": 133,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "accommodation_type",
+          "type": "character"
+        },
+        {
+          "name": "share_pct",
+          "type": "numeric"
+        },
+        {
+          "name": "edition",
+          "type": "character"
+        },
+        {
+          "name": "page",
+          "type": "integer"
+        },
+        {
+          "name": "kind",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/accommodation-type-survey.csv",
+        "json": "https://lovelydata.org/api/v1/accommodation-type-survey.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "accommodation-statistics-yearly",
+      "title": "Hotel and timeshare statistics (yearly)",
+      "topic": "Accommodation",
+      "coverage": "2009-2019, annual",
+      "source": "CBS Aruba",
+      "description": "Rooms, occupancy, room nights, ADR and RevPAR.",
+      "rows": 319,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "segment",
+          "type": "character"
+        },
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/accommodation-statistics-yearly.csv",
+        "json": "https://lovelydata.org/api/v1/accommodation-statistics-yearly.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "accommodation-statistics-monthly",
+      "title": "Hotel and timeshare statistics (monthly)",
+      "topic": "Accommodation",
+      "coverage": "2009-2019, monthly",
+      "source": "CBS Aruba",
+      "description": "Rooms, occupancy, room nights, ADR and RevPAR.",
+      "rows": 3828,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "month",
+          "type": "integer"
+        },
+        {
+          "name": "segment",
+          "type": "character"
+        },
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/accommodation-statistics-monthly.csv",
+        "json": "https://lovelydata.org/api/v1/accommodation-statistics-monthly.json"
+      },
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "arrivals-by-market-long-run",
+      "title": "Stay-over arrivals by market (long run)",
+      "topic": "Tourism",
+      "coverage": "1986-2021, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "Seven source markets, share and thousands.",
+      "rows": 252,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "market",
+          "type": "character"
+        },
+        {
+          "name": "share",
+          "type": "numeric"
+        },
+        {
+          "name": "arrivals_000",
+          "type": "numeric"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/arrivals-by-market-long-run.csv",
+        "json": "https://lovelydata.org/api/v1/arrivals-by-market-long-run.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "tourism-receipts",
+      "title": "Tourism receipts",
+      "topic": "Spending",
+      "coverage": "2000-2010, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "Total travel receipts, BPM6.",
+      "rows": 11,
+      "columns": [
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "travel_credit_aflm",
+          "type": "numeric"
+        },
+        {
+          "name": "tourism_aflm",
+          "type": "numeric"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/tourism-receipts.csv",
+        "json": "https://lovelydata.org/api/v1/tourism-receipts.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "gdp",
+      "title": "Gross domestic product",
+      "topic": "Economy",
+      "coverage": "1986-2021, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "Eight indicators, nominal and real.",
+      "rows": 269,
+      "columns": [
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "unit",
+          "type": "character"
+        },
+        {
+          "name": "vintage",
+          "type": "character"
+        },
+        {
+          "name": "source_table",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/gdp.csv",
+        "json": "https://lovelydata.org/api/v1/gdp.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "cpi-inflation",
+      "title": "Consumer prices and inflation",
+      "topic": "Economy",
+      "coverage": "1986-2021, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "Price index and two inflation measures.",
+      "rows": 108,
+      "columns": [
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "unit",
+          "type": "character"
+        },
+        {
+          "name": "vintage",
+          "type": "character"
+        },
+        {
+          "name": "source_table",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/cpi-inflation.csv",
+        "json": "https://lovelydata.org/api/v1/cpi-inflation.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "tourism-indicators",
+      "title": "Tourism indicators",
+      "topic": "Economy",
+      "coverage": "1986-2021, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "Fourteen indicators from the central bank's tourism table.",
+      "rows": 408,
+      "columns": [
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "unit",
+          "type": "character"
+        },
+        {
+          "name": "vintage",
+          "type": "character"
+        },
+        {
+          "name": "source_table",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/tourism-indicators.csv",
+        "json": "https://lovelydata.org/api/v1/tourism-indicators.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "balance-of-payments",
+      "title": "Balance of payments",
+      "topic": "Economy",
+      "coverage": "2000-2021, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "Current account, BPM6.",
+      "rows": 176,
+      "columns": [
+        {
+          "name": "indicator",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "unit",
+          "type": "character"
+        },
+        {
+          "name": "vintage",
+          "type": "character"
+        },
+        {
+          "name": "source_table",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/balance-of-payments.csv",
+        "json": "https://lovelydata.org/api/v1/balance-of-payments.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "statistical-digest-2021",
+      "title": "Statistical Digest 2021 (all tables)",
+      "topic": "Economy",
+      "coverage": "1984-2022, annual",
+      "source": "Centrale Bank van Aruba, Statistical Digest 2021",
+      "description": "All 83 tables, about 40,400 values, long format.",
+      "rows": 40400,
+      "columns": [
+        {
+          "name": "table_id",
+          "type": "character"
+        },
+        {
+          "name": "block",
+          "type": "character"
+        },
+        {
+          "name": "table_title",
+          "type": "character"
+        },
+        {
+          "name": "label_path",
+          "type": "character"
+        },
+        {
+          "name": "unit_hint",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "numeric"
+        },
+        {
+          "name": "src_ref",
+          "type": "character"
+        },
+        {
+          "name": "source_file",
+          "type": "character"
+        },
+        {
+          "name": "vintage",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/statistical-digest-2021.csv"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "statistical-digest-2021-index",
+      "title": "Statistical Digest 2021 (table index)",
+      "topic": "Economy",
+      "coverage": "1984-2022",
+      "source": "Centrale Bank van Aruba",
+      "description": "Index of the 83 tables.",
+      "rows": 144,
+      "columns": [
+        {
+          "name": "source_file",
+          "type": "character"
+        },
+        {
+          "name": "table_id",
+          "type": "character"
+        },
+        {
+          "name": "block",
+          "type": "character"
+        },
+        {
+          "name": "title",
+          "type": "character"
+        },
+        {
+          "name": "status",
+          "type": "character"
+        },
+        {
+          "name": "orientation",
+          "type": "character"
+        },
+        {
+          "name": "year_min",
+          "type": "integer"
+        },
+        {
+          "name": "year_max",
+          "type": "integer"
+        },
+        {
+          "name": "n_obs",
+          "type": "integer"
+        },
+        {
+          "name": "within_sheet_ambiguous",
+          "type": "integer"
+        },
+        {
+          "name": "label_quality",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/statistical-digest-2021-index.csv",
+        "json": "https://lovelydata.org/api/v1/statistical-digest-2021-index.json"
+      },
+      "updated": "2026-08-30"
+    },
+    {
+      "id": "night-lights-by-district",
+      "title": "Night lights by district",
+      "topic": "Spatial",
+      "coverage": "2012-2025, annual",
+      "source": "NASA Black Marble VNP46A4; districts CBS Aruba; computed by LovelyData",
+      "description": "Sum of annual night-time radiance per district. NASA's processing changed between 2016 and 2017.",
+      "rows": 84,
+      "columns": [
+        {
+          "name": "district",
+          "type": "character"
+        },
+        {
+          "name": "year",
+          "type": "integer"
+        },
+        {
+          "name": "radiance",
+          "type": "numeric"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/night-lights-by-district.csv",
+        "json": "https://lovelydata.org/api/v1/night-lights-by-district.json"
+      },
+      "updated": "2026-12-21"
+    }
+  ]
+}

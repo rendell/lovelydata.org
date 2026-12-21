@@ -1,0 +1,281 @@
+year,indicator,value,label_as_printed
+1998,stayover_nights,4889718,Number of Nights of Stayover-Visitors
+1999,stayover_nights,5143301,Number of Nights of Stayover-Visitors
+2000,stayover_nights,5247824,Number of Nights of Stayover-Visitors
+2001,stayover_nights,5144603,Number of Nights of Stayover-Visitors
+2002,stayover_nights,4862548,Number of Nights of Stayover-Visitors
+2003,stayover_nights,5097571,Number of Nights of Stayover-Visitors
+2004,stayover_nights,5639869,Number of Nights of Stayover-Visitors
+2005,stayover_nights,5694501,Number of Nights of Stayover-Visitors
+2006,stayover_nights,5470542,Number of Nights of Stayover-Visitors
+2007,stayover_nights,5879888,Number of Nights of Stayover-Visitors
+2008,stayover_nights,6268072,Number of Nights of Stayover-Visitors
+2009,stayover_nights,6169650,Number of Nights of Stayover-Visitors
+2010,stayover_nights,6375615,Number of Nights of Stayover-Visitors
+2011,stayover_nights,6685807,Number of Nights of Stayover-Visitors
+2012,stayover_nights,6907143,Number of Nights of Stayover-Visitors
+2013,stayover_nights,7126771,Number of Nights of Stayover-Visitors
+2014,stayover_nights,7692903,Number of Nights of Stayover-Visitors
+2015,stayover_nights,8329592,Number of Nights of Stayover-Visitors
+2016,stayover_nights,7975560,Number of Nights of Stayover-Visitors
+2017,stayover_nights,7966583,Number of Nights of Stayover-Visitors
+2018,stayover_nights,8069965,Number of Nights of Stayover-Visitors
+2019,stayover_nights,8247848,Number of Nights of Stayover-Visitors
+2020,stayover_nights,2895628,Number of Nights of Stayover-Visitors
+2021,stayover_nights,6007047,Number of Nights of Stayover-Visitors
+2022,stayover_nights,7312702,Number of Nights of Stayover-Visitors
+2023,stayover_nights,9071151,Number of Nights of Stayover-Visitors
+2024,stayover_nights,9811665,Number of Nights of Stayover-Visitors
+2025,stayover_nights,10310093,Number of Nights of Stayover-Visitors
+1998,cruise_visitors,257755,Number of Cruise Visitors
+1999,cruise_visitors,289052,Number of Cruise Visitors
+2000,cruise_visitors,490005,Number of Cruise Visitors
+2001,cruise_visitors,487296,Number of Cruise Visitors
+2002,cruise_visitors,582195,Number of Cruise Visitors
+2003,cruise_visitors,542327,Number of Cruise Visitors
+2004,cruise_visitors,576320,Number of Cruise Visitors
+2005,cruise_visitors,552819,Number of Cruise Visitors
+2006,cruise_visitors,591474,Number of Cruise Visitors
+2007,cruise_visitors,481775,Number of Cruise Visitors
+2008,cruise_visitors,556090,Number of Cruise Visitors
+2009,cruise_visitors,606768,Number of Cruise Visitors
+2010,cruise_visitors,569424,Number of Cruise Visitors
+2011,cruise_visitors,599973,Number of Cruise Visitors
+2012,cruise_visitors,582309,Number of Cruise Visitors
+2013,cruise_visitors,688588,Number of Cruise Visitors
+2014,cruise_visitors,667095,Number of Cruise Visitors
+2015,cruise_visitors,607019,Number of Cruise Visitors
+2016,cruise_visitors,656043,Number of Cruise Visitors
+2017,cruise_visitors,792403,Number of Cruise Visitors
+2018,cruise_visitors,815161,Number of Cruise Visitors
+2019,cruise_visitors,832001,Number of Cruise Visitors
+2020,cruise_visitors,255384,Number of Cruise Visitors
+2021,cruise_visitors,135953,Number of Cruise Visitors
+2022,cruise_visitors,610474,Number of Cruise Visitors
+2023,cruise_visitors,817670,Number of Cruise Visitors
+2024,cruise_visitors,897273,Number of Cruise Visitors
+2025,cruise_visitors,970803,Number of Cruise Visitors
+1998,visitor_days,5147473,Total Number of Visitors (days)
+1999,visitor_days,5432353,Total Number of Visitors (days)
+2000,visitor_days,5737829,Total Number of Visitors (days)
+2001,visitor_days,5631899,Total Number of Visitors (days)
+2002,visitor_days,5444743,Total Number of Visitors (days)
+2003,visitor_days,5639898,Total Number of Visitors (days)
+2004,visitor_days,6216189,Total Number of Visitors (days)
+2005,visitor_days,6247320,Total Number of Visitors (days)
+2006,visitor_days,6062016,Total Number of Visitors (days)
+2007,visitor_days,6361663,Total Number of Visitors (days)
+2008,visitor_days,6824162,Total Number of Visitors (days)
+2009,visitor_days,6776418,Total Number of Visitors (days)
+2010,visitor_days,6945039,Total Number of Visitors (days)
+2011,visitor_days,7285780,Total Number of Visitors (days)
+2012,visitor_days,7489452,Total Number of Visitors (days)
+2013,visitor_days,7815359,Total Number of Visitors (days)
+2014,visitor_days,8359998,Total Number of Visitors (days)
+2015,visitor_days,8936611,Total Number of Visitors (days)
+2016,visitor_days,8631603,Total Number of Visitors (days)
+2017,visitor_days,8758986,Total Number of Visitors (days)
+2018,visitor_days,8885126,Total Number of Visitors (days)
+2019,visitor_days,9079849,Total Number of Visitors (days)
+2020,visitor_days,3151012,Total Number of Visitors (days)
+2021,visitor_days,6143000,Total Number of Visitors (days)
+2022,visitor_days,7923176,Total Number of Visitors (days)
+2023,visitor_days,9888821,Total Number of Visitors (days)
+2024,visitor_days,10708938,Total Number of Visitors (days)
+2025,visitor_days,11280896,Total Number of Visitors (days)
+1998,resident_population_midyear,88451,Local Population (midyear)
+1999,resident_population_midyear,89659,Local Population (midyear)
+2000,resident_population_midyear,90588,Local Population (midyear)
+2001,resident_population_midyear,91439,Local Population (midyear)
+2002,resident_population_midyear,92074,Local Population (midyear)
+2003,resident_population_midyear,93128,Local Population (midyear)
+2004,resident_population_midyear,95138,Local Population (midyear)
+2005,resident_population_midyear,97634,Local Population (midyear)
+2006,resident_population_midyear,99405,Local Population (midyear)
+2007,resident_population_midyear,100149,Local Population (midyear)
+2008,resident_population_midyear,100916,Local Population (midyear)
+2009,resident_population_midyear,101604,Local Population (midyear)
+2010,resident_population_midyear,101838,Local Population (midyear)
+2011,resident_population_midyear,102591,Local Population (midyear)
+2012,resident_population_midyear,104109,Local Population (midyear)
+2013,resident_population_midyear,105675,Local Population (midyear)
+2014,resident_population_midyear,106807,Local Population (midyear)
+2015,resident_population_midyear,107906,Local Population (midyear)
+2016,resident_population_midyear,108727,Local Population (midyear)
+2017,resident_population_midyear,108735,Local Population (midyear)
+2018,resident_population_midyear,108908,Local Population (midyear)
+2019,resident_population_midyear,109202,Local Population (midyear)
+2020,resident_population_midyear,108582,Local Population (midyear)
+2021,resident_population_midyear,107700,Local Population (midyear)
+2022,resident_population_midyear,107310,Local Population (midyear)
+2023,resident_population_midyear,107359,Local Population (midyear)
+2024,resident_population_midyear,107995,Local Population (midyear)
+2025,resident_population_midyear,109545,Local Population (midyear)
+1998,resident_person_days,32284615,Local Population (person-days)
+1999,resident_person_days,32725535,Local Population (person-days)
+2000,resident_person_days,33064620,Local Population (person-days)
+2001,resident_person_days,33375235,Local Population (person-days)
+2002,resident_person_days,33607010,Local Population (person-days)
+2003,resident_person_days,33991720,Local Population (person-days)
+2004,resident_person_days,34725370,Local Population (person-days)
+2005,resident_person_days,35636410,Local Population (person-days)
+2006,resident_person_days,36282825,Local Population (person-days)
+2007,resident_person_days,36554385,Local Population (person-days)
+2008,resident_person_days,36834340,Local Population (person-days)
+2009,resident_person_days,37085460,Local Population (person-days)
+2010,resident_person_days,37170870,Local Population (person-days)
+2011,resident_person_days,37445715,Local Population (person-days)
+2012,resident_person_days,37999785,Local Population (person-days)
+2013,resident_person_days,38571375,Local Population (person-days)
+2014,resident_person_days,38984555,Local Population (person-days)
+2015,resident_person_days,39385690,Local Population (person-days)
+2016,resident_person_days,39685355,Local Population (person-days)
+2017,resident_person_days,39688275,Local Population (person-days)
+2018,resident_person_days,39751420,Local Population (person-days)
+2019,resident_person_days,39858730,Local Population (person-days)
+2020,resident_person_days,39632430,Local Population (person-days)
+2021,resident_person_days,39310500,Local Population (person-days)
+2022,resident_person_days,39168150,Local Population (person-days)
+2023,resident_person_days,39186035,Local Population (person-days)
+2024,resident_person_days,39418175,Local Population (person-days)
+2025,resident_person_days,39983925,Local Population (person-days)
+1998,total_person_days,37432088,Total Population (days)
+1999,total_person_days,38157888,Total Population (days)
+2000,total_person_days,38802449,Total Population (days)
+2001,total_person_days,39007134,Total Population (days)
+2002,total_person_days,39051753,Total Population (days)
+2003,total_person_days,39631618,Total Population (days)
+2004,total_person_days,40941559,Total Population (days)
+2005,total_person_days,41883730,Total Population (days)
+2006,total_person_days,42344841,Total Population (days)
+2007,total_person_days,42916048,Total Population (days)
+2008,total_person_days,43658502,Total Population (days)
+2009,total_person_days,43861878,Total Population (days)
+2010,total_person_days,44115909,Total Population (days)
+2011,total_person_days,44731495,Total Population (days)
+2012,total_person_days,45489237,Total Population (days)
+2013,total_person_days,46386734,Total Population (days)
+2014,total_person_days,47344553,Total Population (days)
+2015,total_person_days,48322301,Total Population (days)
+2016,total_person_days,48316958,Total Population (days)
+2017,total_person_days,48447261,Total Population (days)
+2018,total_person_days,48636546,Total Population (days)
+2019,total_person_days,48938579,Total Population (days)
+2020,total_person_days,42783442,Total Population (days)
+2021,total_person_days,45453500,Total Population (days)
+2022,total_person_days,47091326,Total Population (days)
+2023,total_person_days,49074856,Total Population (days)
+2024,total_person_days,50127113,Total Population (days)
+2025,total_person_days,51264821,Total Population (days)
+1998,daily_total_population,102553.66575342466,Daily Total Population (residents + visitors)
+1999,daily_total_population,104542.15890410959,Daily Total Population (residents + visitors)
+2000,daily_total_population,106308.0794520548,Daily Total Population (residents + visitors)
+2001,daily_total_population,106868.8602739726,Daily Total Population (residents + visitors)
+2002,daily_total_population,106991.10410958904,Daily Total Population (residents + visitors)
+2003,daily_total_population,108579.77534246576,Daily Total Population (residents + visitors)
+2004,daily_total_population,112168.65479452055,Daily Total Population (residents + visitors)
+2005,daily_total_population,114749.94520547945,Daily Total Population (residents + visitors)
+2006,daily_total_population,116013.26301369863,Daily Total Population (residents + visitors)
+2007,daily_total_population,117578.21369863013,Daily Total Population (residents + visitors)
+2008,daily_total_population,119612.33424657534,Daily Total Population (residents + visitors)
+2009,daily_total_population,120169.5287671233,Daily Total Population (residents + visitors)
+2010,daily_total_population,120865.50410958905,Daily Total Population (residents + visitors)
+2011,daily_total_population,122552.04109589041,Daily Total Population (residents + visitors)
+2012,daily_total_population,124628.04657534247,Daily Total Population (residents + visitors)
+2013,daily_total_population,127086.94246575343,Daily Total Population (residents + visitors)
+2014,daily_total_population,129711.10410958904,Daily Total Population (residents + visitors)
+2015,daily_total_population,132389.86575342464,Daily Total Population (residents + visitors)
+2016,daily_total_population,132375.22739726029,Daily Total Population (residents + visitors)
+2017,daily_total_population,132732.22191780823,Daily Total Population (residents + visitors)
+2018,daily_total_population,133250.8109589041,Daily Total Population (residents + visitors)
+2019,daily_total_population,134078.298630137,Daily Total Population (residents + visitors)
+2020,daily_total_population,117214.9095890411,Daily Total Population (residents + visitors)
+2021,daily_total_population,124530.13698630137,Daily Total Population (residents + visitors)
+2022,daily_total_population,129017.33150684931,Daily Total Population (residents + visitors)
+2023,daily_total_population,134451.6602739726,Daily Total Population (residents + visitors)
+2024,daily_total_population,137334.55616438357,Daily Total Population (residents + visitors)
+2025,daily_total_population,140451.56438356164,Daily Total Population (residents + visitors)
+1998,tep,14102.665753424662,Tourism Equivalent Population (TEP)
+1999,tep,14883.158904109587,Tourism Equivalent Population (TEP)
+2000,tep,15720.079452054793,Tourism Equivalent Population (TEP)
+2001,tep,15429.860273972605,Tourism Equivalent Population (TEP)
+2002,tep,14917.10410958904,Tourism Equivalent Population (TEP)
+2003,tep,15451.775342465757,Tourism Equivalent Population (TEP)
+2004,tep,17030.654794520553,Tourism Equivalent Population (TEP)
+2005,tep,17115.945205479453,Tourism Equivalent Population (TEP)
+2006,tep,16608.263013698626,Tourism Equivalent Population (TEP)
+2007,tep,17429.213698630134,Tourism Equivalent Population (TEP)
+2008,tep,18696.334246575338,Tourism Equivalent Population (TEP)
+2009,tep,18565.528767123295,Tourism Equivalent Population (TEP)
+2010,tep,19027.50410958905,Tourism Equivalent Population (TEP)
+2011,tep,19961.04109589041,Tourism Equivalent Population (TEP)
+2012,tep,20519.046575342465,Tourism Equivalent Population (TEP)
+2013,tep,21411.942465753425,Tourism Equivalent Population (TEP)
+2014,tep,22904.10410958904,Tourism Equivalent Population (TEP)
+2015,tep,24483.865753424645,Tourism Equivalent Population (TEP)
+2016,tep,23648.227397260285,Tourism Equivalent Population (TEP)
+2017,tep,23997.22191780823,Tourism Equivalent Population (TEP)
+2018,tep,24342.810958904098,Tourism Equivalent Population (TEP)
+2019,tep,24876.298630136997,Tourism Equivalent Population (TEP)
+2020,tep,8632.909589041097,Tourism Equivalent Population (TEP)
+2021,tep,16830.136986301368,Tourism Equivalent Population (TEP)
+2022,tep,21707.33150684931,Tourism Equivalent Population (TEP)
+2023,tep,27092.660273972608,Tourism Equivalent Population (TEP)
+2024,tep,29339.556164383568,Tourism Equivalent Population (TEP)
+2025,tep,30906.564383561636,Tourism Equivalent Population (TEP)
+1998,share_visitors,0.13751498447000876,% of Non-Residents (visitors)
+1999,share_visitors,0.14236513823825886,% of Non-Residents (visitors)
+2000,share_visitors,0.14787285720032772,% of Non-Residents (visitors)
+2001,share_visitors,0.1443812560030686,% of Non-Residents (visitors)
+2002,share_visitors,0.13942377951637663,% of Non-Residents (visitors)
+2003,share_visitors,0.1423080430377584,% of Non-Residents (visitors)
+2004,share_visitors,0.15183078397185612,% of Non-Residents (visitors)
+2005,share_visitors,0.14915863510723615,% of Non-Residents (visitors)
+2006,share_visitors,0.14315831295717935,% of Non-Residents (visitors)
+2007,share_visitors,0.1482350611594059,% of Non-Residents (visitors)
+2008,share_visitors,0.1563077450527276,% of Non-Residents (visitors)
+2009,share_visitors,0.15449447923775636,% of Non-Residents (visitors)
+2010,share_visitors,0.15742708599748,% of Non-Residents (visitors)
+2011,share_visitors,0.16287807952763483,% of Non-Residents (visitors)
+2012,share_visitors,0.16464228670179717,% of Non-Residents (visitors)
+2013,share_visitors,0.16848263126263643,% of Non-Residents (visitors)
+2014,share_visitors,0.17657782089525695,% of Non-Residents (visitors)
+2015,share_visitors,0.18493761296673344,% of Non-Residents (visitors)
+2016,share_visitors,0.1786454147216802,% of Non-Residents (visitors)
+2017,share_visitors,0.18079424551988613,% of Non-Residents (visitors)
+2018,share_visitors,0.18268414866466867,% of Non-Residents (visitors)
+2019,share_visitors,0.1855356078074928,% of Non-Residents (visitors)
+2020,share_visitors,0.07365026871844486,% of Non-Residents (visitors)
+2021,share_visitors,0.13514910842949387,% of Non-Residents (visitors)
+2022,share_visitors,0.16825128262474492,% of Non-Residents (visitors)
+2023,share_visitors,0.20150483987156276,% of Non-Residents (visitors)
+2024,share_visitors,0.21363564265111382,% of Non-Residents (visitors)
+2025,share_visitors,0.22005140718232485,% of Non-Residents (visitors)
+1998,share_residents,0.8624850155299912,% of Residents
+1999,share_residents,0.8576348617617411,% of Residents
+2000,share_residents,0.8521271427996723,% of Residents
+2001,share_residents,0.8556187439969314,% of Residents
+2002,share_residents,0.8605762204836234,% of Residents
+2003,share_residents,0.8576919569622415,% of Residents
+2004,share_residents,0.8481692160281439,% of Residents
+2005,share_residents,0.8508413648927639,% of Residents
+2006,share_residents,0.8568416870428207,% of Residents
+2007,share_residents,0.8517649388405941,% of Residents
+2008,share_residents,0.8436922549472724,% of Residents
+2009,share_residents,0.8455055207622436,% of Residents
+2010,share_residents,0.84257291400252,% of Residents
+2011,share_residents,0.8371219204723652,% of Residents
+2012,share_residents,0.8353577132982029,% of Residents
+2013,share_residents,0.8315173687373636,% of Residents
+2014,share_residents,0.823422179104743,% of Residents
+2015,share_residents,0.8150623870332666,% of Residents
+2016,share_residents,0.8213545852783198,% of Residents
+2017,share_residents,0.8192057544801139,% of Residents
+2018,share_residents,0.8173158513353314,% of Residents
+2019,share_residents,0.8144643921925072,% of Residents
+2020,share_residents,0.9263497312815552,% of Residents
+2021,share_residents,0.8648508915705061,% of Residents
+2022,share_residents,0.8317487173752551,% of Residents
+2023,share_residents,0.7984951601284372,% of Residents
+2024,share_residents,0.7863643573488862,% of Residents
+2025,share_residents,0.7799485928176751,% of Residents

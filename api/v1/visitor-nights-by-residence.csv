@@ -1,0 +1,222 @@
+year,residence,nights
+2009,Total Visitor Nights,6172913
+2010,Total Visitor Nights,6462756
+2011,Total Visitor Nights,6685807
+2012,Total Visitor Nights,6907143
+2013,Total Visitor Nights,7126771
+2014,Total Visitor Nights,7692903
+2015,Total Visitor Nights,8329592
+2016,Total Visitor Nights,7975560
+2017,Total Visitor Nights,7966583
+2018,Total Visitor Nights,8070065
+2019,Total Visitor Nights,8237861
+2020,Total Visitor Nights,2895628
+2021,Total Visitor Nights,6003931
+2022,Total Visitor Nights,7991657
+2023,Total Visitor Nights,9052967
+2024,Total Visitor Nights,9811665
+2025,Total Visitor Nights,10310093
+2009,United States,3888865
+2010,United States,3951899
+2011,United States,3920129
+2012,United States,3915341
+2013,United States,4005860
+2014,United States,4136529
+2015,United States,4408351
+2016,United States,4425317
+2017,United States,4818523
+2018,United States,5155176
+2019,United States,5613805
+2020,United States,2155972
+2021,United States,4681813
+2022,United States,5796668
+2023,United States,6411683
+2024,United States,6889078
+2025,United States,6937183
+2009,Venezuela,612030
+2010,Venezuela,670157
+2011,Venezuela,772863
+2012,Venezuela,903545
+2013,Venezuela,1056837
+2014,Venezuela,1419401
+2015,Venezuela,1726591
+2016,Venezuela,1141833
+2017,Venezuela,654330
+2018,Venezuela,413980
+2019,Venezuela,209080
+2020,Venezuela,12674
+2021,Venezuela,17294
+2022,Venezuela,29351
+2023,Venezuela,37054
+2024,Venezuela,45460
+2025,Venezuela,49098
+2009,Netherlands,515662
+2010,Netherlands,494037
+2011,Netherlands,472198
+2012,Netherlands,482881
+2013,Netherlands,468814
+2014,Netherlands,466068
+2015,Netherlands,453836
+2016,Netherlands,455529
+2017,Netherlands,461441
+2018,Netherlands,474207
+2019,Netherlands,557744
+2020,Netherlands,215187
+2021,Netherlands,470943
+2022,Netherlands,553299
+2023,Netherlands,560951
+2024,Netherlands,518145
+2025,Netherlands,498077
+2009,Colombia,128743
+2010,Colombia,145020
+2011,Colombia,169478
+2012,Colombia,172653
+2013,Colombia,171911
+2014,Colombia,188310
+2015,Colombia,178159
+2016,Colombia,272485
+2017,Colombia,264779
+2018,Colombia,280983
+2019,Colombia,287419
+2020,Colombia,45324
+2021,Colombia,177041
+2022,Colombia,250886
+2023,Colombia,370613
+2024,Colombia,419386
+2025,Colombia,397810
+2009,Brazil,67939
+2010,Brazil,127293
+2011,Brazil,141571
+2012,Brazil,133560
+2013,Brazil,154011
+2014,Brazil,166082
+2015,Brazil,132597
+2016,Brazil,85243
+2017,Brazil,98910
+2018,Brazil,97693
+2019,Brazil,74994
+2020,Brazil,11303
+2021,Brazil,31239
+2022,Brazil,60198
+2023,Brazil,87140
+2024,Brazil,106660
+2025,Brazil,178313
+2009,Canada,295177
+2010,Canada,325141
+2011,Canada,345578
+2012,Canada,390284
+2013,Canada,376897
+2014,Canada,381710
+2015,Canada,378042
+2016,Canada,370256
+2017,Canada,411253
+2018,Canada,445711
+2019,Canada,458499
+2020,Canada,187628
+2021,Canada,150996
+2022,Canada,410208
+2023,Canada,610918
+2024,Canada,648067
+2025,Canada,704856
+2009,Argentina,46072
+2010,Argentina,53279
+2011,Argentina,86820
+2012,Argentina,111984
+2013,Argentina,131884
+2014,Argentina,109994
+2015,Argentina,136139
+2016,Argentina,164575
+2017,Argentina,251844
+2018,Argentina,235742
+2019,Argentina,138393
+2020,Argentina,36179
+2021,Argentina,22807
+2022,Argentina,114626
+2023,Argentina,168460
+2024,Argentina,240151
+2025,Argentina,593113
+2009,Germany,39523
+2010,Germany,37778
+2011,Germany,37818
+2012,Germany,41489
+2013,Germany,37160
+2014,Germany,42872
+2015,Germany,47053
+2016,Germany,45978
+2017,Germany,54486
+2018,Germany,62508
+2019,Germany,64961
+2020,Germany,20743
+2021,Germany,40173
+2022,Germany,58429
+2023,Germany,50461
+2024,Germany,46396
+2025,Germany,46899
+2009,Rest of Europe,183550
+2010,Rest of Europe,189792
+2011,Rest of Europe,236280
+2012,Rest of Europe,228993
+2013,Rest of Europe,262795
+2014,Rest of Europe,274018
+2015,Rest of Europe,262828
+2016,Rest of Europe,263129
+2017,Rest of Europe,274411
+2018,Rest of Europe,303891
+2019,Rest of Europe,300237
+2020,Rest of Europe,98475
+2021,Rest of Europe,146644
+2022,Rest of Europe,244655
+2023,Rest of Europe,201985
+2024,Rest of Europe,189645
+2025,Rest of Europe,215047
+2009,South-Central America,58841
+2010,South-Central America,78298
+2011,South-Central America,84790
+2012,South-Central America,84433
+2013,South-Central America,102846
+2014,South-Central America,144421
+2015,South-Central America,158199
+2016,South-Central America,175858
+2017,South-Central America,177547
+2018,South-Central America,231521
+2019,South-Central America,236265
+2020,South-Central America,37968
+2021,South-Central America,94815
+2022,South-Central America,190190
+2023,South-Central America,286108
+2024,South-Central America,437274
+2025,South-Central America,424460
+2009,United Kingdom,145344
+2010,United Kingdom,183832
+2011,United Kingdom,162803
+2012,United Kingdom,161571
+2013,United Kingdom,108693
+2014,United Kingdom,118846
+2015,United Kingdom,143357
+2016,United Kingdom,217039
+2017,United Kingdom,218361
+2018,United Kingdom,114923
+2019,United Kingdom,116723
+2020,United Kingdom,20211
+2021,United Kingdom,24577
+2022,United Kingdom,119388
+2023,United Kingdom,65277
+2024,United Kingdom,67500
+2025,United Kingdom,43875
+2009,Rest of the World,191167
+2010,Rest of the World,206230
+2011,Rest of the World,255479
+2012,Rest of the World,280409
+2013,Rest of the World,249063
+2014,Rest of the World,244652
+2015,Rest of the World,304440
+2016,Rest of the World,358318
+2017,Rest of the World,280698
+2018,Rest of the World,253730
+2019,Rest of the World,179741
+2020,Rest of the World,53964
+2021,Rest of the World,145589
+2022,Rest of the World,163759
+2023,Rest of the World,202317
+2024,Rest of the World,203903
+2025,Rest of the World,221362
