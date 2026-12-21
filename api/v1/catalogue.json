@@ -190,6 +190,54 @@
       "updated": "2026-10-17"
     },
     {
+      "id": "cruise-schedule",
+      "title": "Cruise ship schedule",
+      "topic": "Tourism",
+      "coverage": "Jan 2025 - Mar 2027, every call (future months provisional)",
+      "source": "Aruba Ports Authority; parsed by LovelyData",
+      "description": "Each cruise call: date, ship, arrival and departure time, berth. Provisional; no passenger numbers.",
+      "rows": 1068,
+      "columns": [
+        {
+          "name": "date",
+          "type": "character"
+        },
+        {
+          "name": "ship",
+          "type": "character"
+        },
+        {
+          "name": "arr",
+          "type": "character"
+        },
+        {
+          "name": "dep",
+          "type": "character"
+        },
+        {
+          "name": "berth",
+          "type": "character"
+        },
+        {
+          "name": "new_call",
+          "type": "integer"
+        },
+        {
+          "name": "source_pdf",
+          "type": "character"
+        },
+        {
+          "name": "ship_std",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/cruise-schedule.csv",
+        "json": "https://lovelydata.org/api/v1/cruise-schedule.json"
+      },
+      "updated": "2026-12-21"
+    },
+    {
       "id": "yearbook-tourism-tables",
       "title": "Statistical Yearbook tourism tables",
       "topic": "Tourism",
