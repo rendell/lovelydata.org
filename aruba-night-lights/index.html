@@ -64,7 +64,7 @@ const D = {"years":[2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,
 const $ = id => document.getElementById(id);
 const sa = $("a"), sb = $("b");
 D.years.forEach(y => { sa.add(new Option(y, y)); sb.add(new Option(y, y)); });
-sa.value = 2017; sb.value = 2025;
+sa.value = 2012; sb.value = 2025;   // Iteration 3: opens on the full span (Rendell, 21 Dec)
 let pos = 0.5;
 function setPos(p){ pos = Math.max(0, Math.min(1, p));
   $("topWrap").style.clipPath = `inset(0 ${(1-pos)*100}% 0 0)`; $("handle").style.left = (pos*100)+"%";
