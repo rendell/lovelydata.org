@@ -1,3 +1,4 @@
+# Iteration: 2 (22 Dec 2026): the manifest lives in the hub (aruba-data/datasets/_lovelydata-api-manifest.csv), never in this public repo: its licence notes on held rows are internal
 # Iteration: 1 (21 Dec 2026)
 # Builds the LovelyData static API: api/v1/<id>.csv (+ .json for files under 3 MB) and
 # api/v1/catalogue.json, from api/manifest.csv. Only rows with publish = yes are built; the hub
@@ -12,7 +13,7 @@ base <- "https://lovelydata.org/api/v1/"
 out <- file.path("api", "v1"); dir.create(out, recursive = TRUE, showWarnings = FALSE)
 unlink(list.files(out, full.names = TRUE))   # rebuilt from scratch every time: a withdrawn dataset disappears
 
-m <- read.csv(file.path("api", "manifest.csv"), stringsAsFactors = FALSE, check.names = FALSE)
+m <- read.csv(file.path(hub, "_lovelydata-api-manifest.csv"), stringsAsFactors = FALSE, check.names = FALSE)
 m <- m[m$publish == "yes", ]
 src_path <- function(p) if (startsWith(p, "CE:")) file.path(ce, sub("^CE:", "", p)) else file.path(hub, p)
 
