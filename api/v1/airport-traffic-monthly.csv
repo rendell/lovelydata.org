@@ -1,0 +1,27 @@
+month,rgp_departing,rgp_prev_year_reported,seats,flight_departures,load_factor_pct,total_departing,transit,transfer,share_usa,share_canada,share_latam_carib,share_europe,share_dutch_carib,share_basis,layout,source_pdf,notes
+2024-09,108788,,138804,1009,85.0,118004,8013,34,69.0,1.9,18.0,6.5,4.6,region_counts,2024,AAA_Statistics_YTD_-_September_2024.pdf,
+2024-10,113786,,143461,1055,86.2,123724,8869,43,69.2,3.2,16.2,5.6,5.9,region_counts,2024,AAA_Statistics_YTD_-_October_2024.pdf,
+2024-11,117262,,149868,1027,83.9,125780,7292,32,67.9,5.8,15.8,4.7,5.7,region_counts,2024,AAA_Statistics_YTD_-_November_2024.pdf,
+2024-12,130278,,174140,1230,80.0,139385,7583,159,67.7,6.1,16.4,4.4,5.3,region_counts,2024,AAA_Statistics_YTD_-_December_2024.pdf,
+2025-01,145908,134800,180320,1266,86.4,155771,8237,90,68.3,5.8,17.4,4.2,4.3,region_counts,2025,AAA_Statistics_YTD_-_January_2025.pdf,
+2025-02,128018,126352,163635,1138,83.5,136661,7348,46,71.2,6.3,14.6,3.8,4.0,region_counts,2025,AAA_Statistics_YTD_-_February_2025.pdf,
+2025-03,159011,149776,196303,1351,85.6,167996,7492,130,72.8,6.4,13.3,3.6,3.8,region_counts,2025,AAA_Statistics_YTD_-_March_2025.pdf,highlights flights 1274 != by-month series 1351; series used
+2025-04,140714,141032,169904,1205,87.4,148465,6352,45,71.1,4.8,15.9,3.9,4.3,region_counts,2025,AAA_Statistics_YTD_-_April_2025.pdf,
+2025-05,126696,120879,161279,1154,82.9,133694,5639,64,71.2,2.6,16.9,4.7,4.7,region_counts,2025,AAA_Statistics_YTD_-_May_2025.pdf,
+2025-06,129777,127948,161685,1166,84.5,136548,5520,73,71.1,2.2,17.3,4.5,4.9,region_counts,2025,AAA_Statistics_YTD_-_June_2025.pdf,
+2025-07,158774,147673,178753,1274,92.7,165700,5490,62,68.9,2.3,20.1,4.3,4.4,region_counts,2025,AAA_Statistics_YTD_-_July_2025.pdf,
+2025-08,152966,143066,171333,1224,93.1,159433,5025,28,70.3,2.5,18.4,4.4,4.4,region_counts,2025,AAA_Statistics_YTD_-_August_2025.pdf,
+2025-09,110472,108788,128347,968,90.4,115985,4370,50,63.0,2.4,23.2,5.8,5.6,region_counts,2025,AAA_Statistics_YTD_-_September_2025.pdf,
+2025-10,120046,113786,145587,1076,87.8,127869,6611,20,64.8,2.6,22.0,5.1,5.5,region_counts,2025,AAA_Statistics_YTD_-_October_2025.pdf,
+2025-11,131275,117262,160802,1151,86.6,139269,6636,17,64.6,6.6,19.5,4.2,5.1,region_counts,2025,AAA_Statistics_YTD_-_November_2025.pdf,
+2025-12,142000,,187774,1316,80.5,151110,7534,34,66.4,6.4,18.3,4.2,4.8,region_counts,2025,AAA_Statistics_YTD_-_December_2025.pdf,"highlights RGP 120046 != by-month series 142000 (AAA_Statistics_YTD_-_December_2025.pdf); series used; highlights flights 1076 != by-month series 1316; series used; highlights seats/LF inconsistent with departing 151110: seats set to departing/LF from dashboard check; highlights page is a copy of Oct 2025: seats from dashboard (187,774), LF = departing/seats, prior-year bracket dropped"
+2026-01,153929,145908,193581,1355,83.7,162081,6350,31,65.9,5.8,19.8,4.2,4.3,region_counts,2026,AAA_Statistics_-_January_2026.pdf,
+2026-02,140963,128018,174841,1229,85.3,149109,6516,44,67.3,6.7,18.1,3.8,4.2,region_counts,2026,AAA_Statistics_-_February_2026.pdf,
+2026-03,165855,159011,203431,1411,86.3,175604,8130,29,69.3,6.3,16.7,3.7,4.0,region_counts,2026,AAA_Statistics_-_March_2026.pdf,
+2026-04,162554,140714,194626,1370,88.4,172054,7970,6,68.0,5.6,18.4,3.6,4.4,region_counts,2026,AAA_Statistics_-_April_2026.pdf,highlights flights 1373 != by-month series 1370; series used
+2026-05,144371,126696,178940,1301,86.3,154502,8633,13,67.0,6.0,19.0,4.0,4.0,highlights_pct,2026,AAA_Statistics_-_May_2026.pdf,
+2026-06,147900,,186036,1329,84.6,157306,7849,92,68.0,2.0,21.0,4.0,5.0,highlights_pct,2026,AAA_Statistics_-_June_2026.pdf,
+2026-07,177743,,202481,1419,93.0,188389,1519,58,66.0,2.0,24.0,4.0,4.0,highlights_pct,2026,AAA_Statistics_-_July_2026.pdf,"; transit 1519 as printed looks wrong (departing - RGP - transit - transfer = 9069, usually ~1,300)"
+2026-08,164931,,189554,1333,93.0,176367,9849,16,65.0,2.0,24.0,4.0,4.0,highlights_pct,2026,AAA_Statistics_-_August_2026.pdf,
+2026-09,127042,,149571,1116,92.2,137845,9122,31,58.0,2.0,29.0,5.0,5.0,highlights_pct,2026,AAA_Statistics_-_September_2026.pdf,
+2026-10,137132,,167314,1215,89.1,149090,10603,22,62.0,3.0,26.0,5.0,5.0,highlights_pct,2026,AAA_Statistics_-_October_2026.pdf,

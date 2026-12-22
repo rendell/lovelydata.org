@@ -238,6 +238,94 @@
       "updated": "2026-12-21"
     },
     {
+      "id": "airport-traffic-monthly",
+      "title": "Airport traffic (monthly)",
+      "topic": "Tourism",
+      "coverage": "Sep 2024 - Oct 2026, monthly (Jan-Aug 2024 not available)",
+      "source": "Aruba Airport Authority N.V.; parsed by LovelyData",
+      "description": "Departing revenue passengers (RGP), outbound seats, flight departures, load factor, transit and transfer passengers, and RGP by market region. Departures only; residents and visitors are not split. See notes column for corrections against the source charts.",
+      "rows": 26,
+      "columns": [
+        {
+          "name": "month",
+          "type": "character"
+        },
+        {
+          "name": "rgp_departing",
+          "type": "integer"
+        },
+        {
+          "name": "rgp_prev_year_reported",
+          "type": "integer"
+        },
+        {
+          "name": "seats",
+          "type": "integer"
+        },
+        {
+          "name": "flight_departures",
+          "type": "integer"
+        },
+        {
+          "name": "load_factor_pct",
+          "type": "numeric"
+        },
+        {
+          "name": "total_departing",
+          "type": "integer"
+        },
+        {
+          "name": "transit",
+          "type": "integer"
+        },
+        {
+          "name": "transfer",
+          "type": "integer"
+        },
+        {
+          "name": "share_usa",
+          "type": "numeric"
+        },
+        {
+          "name": "share_canada",
+          "type": "numeric"
+        },
+        {
+          "name": "share_latam_carib",
+          "type": "numeric"
+        },
+        {
+          "name": "share_europe",
+          "type": "numeric"
+        },
+        {
+          "name": "share_dutch_carib",
+          "type": "numeric"
+        },
+        {
+          "name": "share_basis",
+          "type": "character"
+        },
+        {
+          "name": "layout",
+          "type": "integer"
+        },
+        {
+          "name": "source_pdf",
+          "type": "character"
+        },
+        {
+          "name": "notes",
+          "type": "character"
+        }
+      ],
+      "files": {
+        "csv": "https://lovelydata.org/api/v1/airport-traffic-monthly.csv",
+        "json": "https://lovelydata.org/api/v1/airport-traffic-monthly.json"
+      },
+      "updated": "2026-12-21"
+    },
+    {
       "id": "yearbook-tourism-tables",
       "title": "Statistical Yearbook tourism tables",
       "topic": "Tourism",
